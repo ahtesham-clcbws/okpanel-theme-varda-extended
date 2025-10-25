@@ -1,0 +1,62 @@
+configUpdateScript: "/home/ahtesham/OkPanel/scripts/setTheme.sh"
+wallpaperUpdateScript: "/home/ahtesham/OkPanel/scripts/setWallpaper.sh"
+
+weather:
+  latitude: "28.3636"
+  longitude: "77.1348"
+  temperatureUnit: "celsius"
+  speedUnit: "kph"
+
+systemCommands:
+  logout: "hyprctl dispatch exit"
+  lock: "pidof hyprlock || hyprlock"
+  restart: "systemctl reboot"
+  shutdown: "systemctl hibernate"
+
+barWidgets:
+  custom1:
+    execOnInit: "/home/ahtesham/.config/OkPanel/cpuScript.sh"
+  shortcut1:
+    icon: "󱂵"
+    iconOffset: 1
+    launch: "thunar /home/ahtesham"
+    class: "thunar"
+  shortcut2:
+    icon: "󰇩"
+    iconOffset: 1
+    launch: "flatpak run com.microsoft.Edge"
+    class: "microsoft-edge"
+  shortcut3:
+    icon: ""
+    iconOffset: 1
+    launch: "code -d"
+    newWindow: "code -d"
+    class: "Code"
+  shortcut4:
+    icon: ""
+    iconOffset: 1
+    launch: "footclient -D /home/ahtesham"
+    class: "footclient"
+  shortcut5:
+    icon: ""
+    iconOffset: 1
+    launch: "wasistlos"
+    class: "wasistlos"
+  shortcut6:
+    icon: ""
+    iconOffset: 1
+    launch: "subl"
+    class: "sublime_text"
+  shortcut7:
+    icon: ""
+    iconOffset: 1
+    launch: "perplexity"
+    class: "Perplexity"  
+  shortcut20:
+    icon: ""
+    iconOffset: 1
+    launch: "okpanel notification"
+
+wallpaper:
+  showWallpaper: true
+  wallpaperDir: /home/ahtesham/Wallpapers

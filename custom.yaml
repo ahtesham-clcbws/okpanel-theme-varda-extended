@@ -1,0 +1,121 @@
+icon: "⚔"
+iconOffset: 3
+wallpaper:
+  wallpaperDir: /home/ahtesham/Wallpapers
+
+systemMenu:
+  widgets:
+    - clock
+    - quickActions1
+    - network
+    - bluetooth
+    - audioOut
+    - audioIn
+    - powerProfile
+    - lookAndFeel
+    - mprisPlayers
+    - notificationHistory
+  quickActions1:
+    maxPerRow: 5
+    actions:
+      - bluetoothToggle
+      - airplaneModeToggle
+      - nightlightToggle
+      - doNotDisturbToggle
+      - colorPicker
+  clock:
+    dayAllCaps: true
+
+frame:
+  calendar:
+    position: "right"
+    pushContent: true
+  appLauncher:
+    position: "left"
+    pushContent: true
+  menu:
+    pushContent: true
+  notifications:
+    pushContent: true
+  clipboardManager:
+    position: "right"
+    pushContent: true
+  screenshotTool:
+    position: "right"
+
+barWidgets:
+  workspaces:
+    largeActive: true
+    scrollUpCommand: r+1
+    scrollDownCommand: r-1
+  tray:
+    collapsable: false
+
+leftBar:
+  centerWidgets:
+    - shortcut1
+    - shortcut2
+    - shortcut3
+    - shortcut4
+    - shortcut5
+    - shortcut6
+    - shortcut7
+
+topBar:
+  paddingStart: 6
+  paddingTop: 2
+  paddingBottom: 0
+  paddingEnd: 6
+  leftWidgets:
+    - menu
+  centerWidgets:
+    - workspaces
+  rightWidgets:
+    - logout
+    - lock
+    - restart
+    - shutdown
+
+bottomBar:
+  paddingStart: 6
+  paddingTop: 0
+  paddingBottom: 2
+  paddingEnd: 6
+  leftWidgets:
+    - appLauncher
+  centerWidgets:
+    - cavaWaveform
+    - mprisControls
+    - mprisPrimaryPlayerSwitcher
+    - mprisTrackInfo
+  rightWidgets:
+    - powerProfile
+    - audioOut
+    - audioIn
+    - bluetooth
+    - vpnIndicator
+    - network
+    - battery
+    - custom1
+    - shortcut20
+    - clock
+
+rightBar:
+  centerWidgets:
+    - colorPicker
+    - tray
+    - screenshot
+    - clipboardManager
+    - recordingIndicator
+
+theme:
+  name: varda
+  colors:
+    background: "#0C0E11"
+    foreground: "#D0EBEE"
+    primary: "#52677C"
+    buttonPrimary: "#52677C"
+    warning: "#733447"
+    barBorder: "#52677C"
+    windowBorder: "#D0EBEE"
+    alertBorder: "#52677C"
